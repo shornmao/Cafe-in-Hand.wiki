@@ -9,5 +9,5 @@ While I see lots of amazing and incredible applications from App Store every tim
 
 That is reason why I launched this personal project.
 
-# Project Scope
+# Scope and Purpose
 _To be continued._
