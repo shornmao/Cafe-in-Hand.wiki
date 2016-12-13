@@ -29,6 +29,7 @@ My favorite final product should work for the following features.
 * Make order
 * Payment
 * Review order history
+
 ## Release 2
 _to be considered in the future_
 
