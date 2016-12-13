@@ -17,5 +17,10 @@ However if little items are sellable in your shelf, and usually only one staff s
 These handheld device is just Apple iPhone and iPad product family. I'm sorry but I have no plan to support the other brands and models. As you knew now, I'm really Apple fans. And also this is my iOS learning project.
 
 # Features
-My favorite final product should work as the following features.
+My favorite final product should work for the following features.
 * Simple and user friendly [[workflow|workflow]]
+* Sufficient interactive performance
+* Fit everyday essential sales and accounting tasks
+* Review all sales history
+
+# Development Roadmap
