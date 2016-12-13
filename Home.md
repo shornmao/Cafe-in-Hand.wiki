@@ -34,9 +34,9 @@ My favorite final product should work for the following features.
 _to be considered in the future_
 
 # Development Lesson Learns
-During developing, I would create and update a [[development log|Developmen Log]. It collects the questions and solutions in this project.
+During developing, I would create and update a [[development log|Developmen Log]]. It collects the questions and solutions in this project.
 
-In the meantime, I will share some useful [[references|Development Resources].
+In the meantime, I will share some useful [[references|Development Resources]].
 
 If you are interested in development details or want to learn iOS together with me, you could feel free to use them.
 
