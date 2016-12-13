@@ -24,3 +24,11 @@ My favorite final product should work for the following features.
 * Review all sales history
 
 # Development Roadmap
+## Release 1
+* Maintains menu
+* Make order
+* Payment
+* Review order history
+## Release 2
+_to be considered in the future_
+
