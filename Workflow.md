@@ -1,4 +1,4 @@
-Simple and User-friendly
+Simple and User Friendly
 ***
 # Legends
 > _Actions by machine_
