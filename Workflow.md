@@ -85,7 +85,7 @@ Simple and User Friendly
 1. **Tap `Clear`**
 2. _Replace selected image with blank image_
 
-# `Monthly Report` `History` (Any time)
+# `Orders` `History` (Any time)
 ## Main workflow
 1. _Display all sales order list grouped by each month in `section`_
 2. _Daily revenue and number of orders is shown in each `cell`_
@@ -109,18 +109,18 @@ Simple and User Friendly
 2. _Move item to `Sellable` or `Unsellable`_
 3. _Go back to `Sellable` or `Unsellable`_ (depending on transition from `Sellable` or `Unsellable`)
 
-# `Daily Report` `History` (from `Monthly Report`)
+# `Daily Report` `History` (from `Orders`)
 ## Main workflow
 1. _Display year and month in `title`_
-1. _Display all sales order list of this month grouped by each day in `section`_
+1. _Display all sales order list of this day without sections_
 2. _Display id, guest name and total price for each order in one `cell`_
 3. **Swipe and tap favorite `cell`**
 4. _Transit to `Order Info`_
 5. _Come back from `Order Info`_ (see `Order Info`)
 
-## Alternative workflow: go back to `Monthly Report` in any time
+## Alternative workflow: go back to `Orders` in any time
 1. **Tap `back`**
-2. _Go back to `Monthly Report`_
+2. _Go back to `Orders`_
 
 # `Order Info` `History` (from `Daily Report`)
 ## Main workflow
@@ -131,7 +131,7 @@ Simple and User Friendly
 
 ## Alternative workflow: go back to `Daily Report`
 1. **Tap `back`**
-2. _Go back to `Monthly Report`_
+2. _Go back to `Orders`_
 
 # Miscellaneous
 ## `Tab Bar` in bottom
