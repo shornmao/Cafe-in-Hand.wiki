@@ -1,1 +1,0 @@
-![Mao, Sheng Yao](https://github.com/shornmao/Cafe-in-Hand/wiki/img/IMG_1277.jpg)
