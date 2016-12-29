@@ -126,7 +126,6 @@ Simple and User Friendly
 ## Main workflow
 1. _Display `ID#`, `Guest`, `Total` of this order_
 2. _Display unit price, amount and subtotal for each item in one `cell`_
-3. _Display also current price and subtotal/total calculated by this price in the same `cell` for comparison_
 4. **Swipe favorite `cell`**
 
 ## Alternative workflow: go back to `Daily Report`
