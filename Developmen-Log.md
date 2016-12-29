@@ -1,6 +1,5 @@
-[[https://github.com/shornmao/Cafe-in-Hand/wiki/img/IMG_1277.jpg|alt=shornmao]]
-===
-
+There are some lesson learns in development.
+====
 # Design Consideration
 
 # Implementation Techniques
