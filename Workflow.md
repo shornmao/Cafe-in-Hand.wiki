@@ -87,7 +87,7 @@ Simple and User Friendly
 
 # `Orders` `History` (Any time)
 ## Main workflow
-1. _Display all sales order list grouped by each month in `section`_
+1. _Display all sales order list grouped by each month in `section` with `revenue` of this month_
 2. _Daily revenue and number of orders is shown in each `cell`_
 3. **Swipe and tap favorite `cell`**
 4. _Transit to `Daily Report`_
